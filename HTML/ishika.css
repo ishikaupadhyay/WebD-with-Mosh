@@ -1,0 +1,16 @@
+  h1{
+            background-color: black;
+            font-family: 'Times New Roman', Times, serif;
+            color: black;
+        }
+        body{
+            align-items: center;
+            background-color: yellow;
+        }
+        img {
+            width: 100px;
+            border-radius: 50px;
+            float: left;
+            margin: 10px;
+
+        } 

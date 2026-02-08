@@ -1,0 +1,20 @@
+*{
+    margin:0% ;
+    padding:0%;
+}
+
+html,body{
+    height:100%;
+    background-color: aqua;
+}
+.CLASS1{
+    color:blue;
+text-align: center;
+    font-style: bold;
+
+}
+h2{
+    margin:10px;
+    padding:10px;
+    background-color: blueviolet;
+}
